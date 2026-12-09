@@ -75,7 +75,7 @@ services:
       - seaweedfs-data:/data
 
   seq:
-    image: datalust/seq:2026.1
+    image: datalust/seq:2026.2.17775
     environment:
       ACCEPT_EULA: "Y"
       SEQ_FIRSTRUN_NOAUTHENTICATION: "true"
