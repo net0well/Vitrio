@@ -13,16 +13,16 @@ dependencies:
   flutter_riverpod: ^3.4.3
   riverpod_annotation: ^4.0.7
   go_router: ^18.1.2
-  http: ^1.6.0
+  http: ^1.7.0
   flutter_secure_storage: ^11.2.0
-  flutter_svg: ^2.3.2
+  flutter_svg: ^2.5.1
   shared_preferences: ^2.5.6
   intl: ^0.20.3
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   flutter_localizations:
     sdk: flutter
-  geolocator: ^14.1.2
-  geocoding: ^5.0.1
+  geolocator: ^14.2.0
+  geocoding: ^5.1.0
   image_picker: ^1.2.4
   share_plus: ^13.3.1
   url_launcher: ^6.3.3
